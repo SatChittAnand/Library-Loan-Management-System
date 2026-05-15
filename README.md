@@ -1,4 +1,4 @@
-````markdown
+
 # Library Loan Management System
 
 A console-based JDBC mini project developed using Java and Apache Derby Database.  
@@ -44,7 +44,7 @@ src/
       ├── TransactionService.java
       ├── BusinessLogic.java
       ├── PerformanceEvaluator.java
-````
+
 
 ---
 
